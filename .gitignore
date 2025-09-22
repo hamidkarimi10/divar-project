@@ -1,0 +1,41 @@
+# --------------------------------------
+# Laravel
+# --------------------------------------
+/backend/vendor
+/backend/node_modules
+/backend/public/storage
+/backend/storage/*.key
+/backend/.env
+/backend/.env.backup
+/backend/.env.example
+/backend/.phpunit.result.cache
+/backend/homestead.yaml
+/backend/Homestead.json
+/backend/.vagrant
+/backend/.idea
+
+# --------------------------------------
+# Next.js
+# --------------------------------------
+/frontend/node_modules
+/frontend/.next
+/frontend/out
+/frontend/.env
+/frontend/.env.local
+/frontend/.env.development.local
+/frontend/.env.test.local
+/frontend/.env.production.local
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+/frontend/.pnpm-debug.log*
+
+# --------------------------------------
+# OS & Editor files (عمومی)
+# --------------------------------------
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+.idea/
+.vscode/

@@ -1,0 +1,23 @@
+<?php
+
+namespace App\Models\Advertise;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\SoftDeletes;
+
+class CategoryAttribute extends Model
+{
+    use HasFactory , SoftDeletes;
+    protected $guarded = ['id'];
+
+      protected $cascadeDeletes = ['children'];
+
+      public function category(){
+        return $this->belongsTo(Category::class);
+      }
+
+       public function categoryValues(){
+        return $this->hasMany(CategoryValue::class);
+      }
+}
